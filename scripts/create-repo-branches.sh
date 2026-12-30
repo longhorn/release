@@ -24,6 +24,7 @@ repos=(
   "longhorn/longhorn-tests"
   "longhorn/cli"
   "longhorn/dep-versions"
+  "longhorn/go-spdk-helper"
 )
 
 function teardown() {
